@@ -2,7 +2,7 @@ import React from 'react';
 import '../App.css';
 import {
     Typography,
-} from '@material-ui/core';
+} from '@mui/material';
 import MainButton from './mainButton';
 
 interface IProps {
