@@ -1,11 +1,11 @@
 import React from 'react';
 import './App.css';
-import NameList from './Component/list';
+import NameList from './Components/list';
 import {
   Typography,
   TextField,
-} from '@material-ui/core';
-import MainButton from './Component/mainButton';
+} from '@mui/material';
+import MainButton from './Components/mainButton';
 
 interface IProps { }
 
